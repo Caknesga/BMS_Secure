@@ -1,0 +1,4 @@
+-r ../host/requirements.txt
+streamlit>=1.68,<2
+plotly>=6,<7
+pandas>=2.2.3,<3
